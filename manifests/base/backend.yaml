@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: sainijays39/ai-task-platform-backend:latest
+          image: sainijays22/ai-task-platform-backend:latest
           ports:
             - containerPort: 5000
           envFrom:

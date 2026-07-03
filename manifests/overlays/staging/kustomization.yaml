@@ -49,12 +49,12 @@ patches:
         value: staging.app.example.com
 
 images:
-  - name: sainijays39/ai-task-platform-backend
-    newName: sainijays39/ai-task-platform-backend
+  - name: sainijays22/ai-task-platform-backend
+    newName: sainijays22/ai-task-platform-backend
     newTag: staging-latest
-  - name: sainijays39/ai-task-platform-frontend
-    newName: sainijays39/ai-task-platform-frontend
+  - name: sainijays22/ai-task-platform-frontend
+    newName: sainijays22/ai-task-platform-frontend
     newTag: staging-latest
-  - name: sainijays39/ai-task-platform-worker
-    newName: sainijays39/ai-task-platform-worker
+  - name: sainijays22/ai-task-platform-worker
+    newName: sainijays22/ai-task-platform-worker
     newTag: staging-latest
