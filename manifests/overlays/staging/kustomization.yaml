@@ -31,6 +31,16 @@ patches:
         path: /spec/replicas
         value: 1
   - target:
+      kind: HorizontalPodAutoscaler
+      name: worker
+    patch: |-
+      - op: replace
+        path: /spec/minReplicas
+        value: 1
+      - op: replace
+        path: /spec/maxReplicas
+        value: 3
+  - target:
       kind: Ingress
       name: ai-task-platform
     patch: |-
