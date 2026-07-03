@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: REGISTRY_PLACEHOLDER/ai-task-platform-frontend:latest
+          image: sainijays39/ai-task-platform-frontend:latest
           ports:
             - containerPort: 8080
           resources:

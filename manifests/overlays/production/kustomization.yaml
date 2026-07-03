@@ -16,12 +16,12 @@ patches:
         value: app.example.com
 
 images:
-  - name: REGISTRY_PLACEHOLDER/ai-task-platform-backend
-    newName: REGISTRY_PLACEHOLDER/ai-task-platform-backend
+  - name: sainijays39/ai-task-platform-backend
+    newName: sainijays39/ai-task-platform-backend
     newTag: latest
-  - name: REGISTRY_PLACEHOLDER/ai-task-platform-frontend
-    newName: REGISTRY_PLACEHOLDER/ai-task-platform-frontend
+  - name: sainijays39/ai-task-platform-frontend
+    newName: sainijays39/ai-task-platform-frontend
     newTag: latest
-  - name: REGISTRY_PLACEHOLDER/ai-task-platform-worker
-    newName: REGISTRY_PLACEHOLDER/ai-task-platform-worker
+  - name: sainijays39/ai-task-platform-worker
+    newName: sainijays39/ai-task-platform-worker
     newTag: latest
