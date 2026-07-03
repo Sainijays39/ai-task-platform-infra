@@ -1,0 +1,50 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: ai-task-platform-staging
+
+resources:
+  - ../../base
+
+namePrefix: ""
+
+patches:
+  - target:
+      kind: Deployment
+      name: backend
+    patch: |-
+      - op: replace
+        path: /spec/replicas
+        value: 1
+  - target:
+      kind: Deployment
+      name: frontend
+    patch: |-
+      - op: replace
+        path: /spec/replicas
+        value: 1
+  - target:
+      kind: Deployment
+      name: worker
+    patch: |-
+      - op: replace
+        path: /spec/replicas
+        value: 1
+  - target:
+      kind: Ingress
+      name: ai-task-platform
+    patch: |-
+      - op: replace
+        path: /spec/rules/0/host
+        value: staging.app.example.com
+
+images:
+  - name: REGISTRY_PLACEHOLDER/ai-task-platform-backend
+    newName: REGISTRY_PLACEHOLDER/ai-task-platform-backend
+    newTag: staging-latest
+  - name: REGISTRY_PLACEHOLDER/ai-task-platform-frontend
+    newName: REGISTRY_PLACEHOLDER/ai-task-platform-frontend
+    newTag: staging-latest
+  - name: REGISTRY_PLACEHOLDER/ai-task-platform-worker
+    newName: REGISTRY_PLACEHOLDER/ai-task-platform-worker
+    newTag: staging-latest
